@@ -1,7 +1,0 @@
-= Spring Boot 1.1 Release Notes
-
-== Upgrading from Spring Boot 1.0
-
-=== HealthIndicators
-The `SimpleHealthIndicator` has been renamed to `SimpleDataSourceHealthIndicator`
-
