@@ -1,3 +1,38 @@
-Spring Boot takes an opinionated view of building production-ready Spring applications. Favors convention over configuration and is designed to get you up and running as quickly as possible.
+# About SpringBoot MvnLauncher
 
-See http://projects.spring.io/spring-boot[projects.spring.io/spring-boot] for details.
+Tired of classpath, giant web app archives uploads, complex assemblies and complicated deployment and distribution models?
+Why not just run the application directly from online Maven repository, with only <150KB of independent, standalone
+bootstrap code, without the full-blown Maven infrastructure on client?
+
+## Status
+
+ - implementing some improvements based on users' feedback
+ - optimizing for usability, tuning defaults
+ - trying to reduce the size of the code base
+ - moving the code to dedicated module (to keep default bootstrap as lightweight as possible)
+ - implementing generic "vault" based on X.509 certificates (primarily to support secure store for Maven repository credentials, and more)
+ - documenting (about, getting started, reference)
+ - working on unit tests
+ - Due Date: Feb 28, 2015 (Got delayed, and I assume I've still got time since nobody really cares yet. If you do, drop me an email)
+
+## Documentation
+
+ - https://github.com/patrikbeno/spring-boot/wiki/About[About (this page)]
+ - https://github.com/patrikbeno/spring-boot/wiki/Getting-Started[Getting Started]
+ - https://github.com/patrikbeno/spring-boot/wiki/Reference[Reference]
+
+## Download
+
+ - https://github.com/patrikbeno/spring-boot/raw/MvnLauncherDist/springboot.jar
+
+## FAQ
+
+### Comparison with Capsule
+
+Capsule deals with a lot of different things that are out of scope of `SpringBoot Launcher` (like JVM selection, JVM arguments, native libraries, or Maven dependencies resolution from `pom.xml`)
+
+SpringBoot Launcher is designed to be a lightweight, plain old Java, JRE-only, no dependencies, minimum-footprint application launcher. While JVM-related stuff is considered to be the responsibility of JVM launcher, dependencies resolution is owned by build process (Maven/Gradle/etc). `SpringBoot Launcher` requires the build system to resolve all dependencies and persist this information in artifact's manifest so that the launcher does not have to do any possibly error-prone heavy lifting (especially when it comes to version ranges, profiles, properties, placeholders, and stuff like that which usually occurs in POMs).
+
+---
+
+-- mailto:patrikbeno@gmail.com[Patrik Beno], May 2014 - January 2015
