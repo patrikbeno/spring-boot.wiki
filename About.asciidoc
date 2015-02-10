@@ -4,6 +4,10 @@ Tired of classpath, giant web app archives uploads, complex assemblies and compl
 Why not just run the application directly from online Maven repository, with only <150KB of independent, standalone
 bootstrap code, without the full-blown Maven infrastructure on client?
 
+## Disclaimer
+
+This is standard fork of spring-boot repository. Original intention is to contribute this work to SpringBoot project and submit a pull request. However, this is not a regular bugfix or a small feature patch. I expect it may take some time before this will be reviewed and hopefully, accepted. Meanwhile, I want to provide this as a standalone, usable project, independent from the ongoing review process, for all those interested in this solution.
+
 ## Status
 
  - implementing some improvements based on users' feedback
