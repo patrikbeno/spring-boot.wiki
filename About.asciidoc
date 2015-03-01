@@ -10,14 +10,11 @@ This is standard fork of spring-boot repository. Original intention is to contri
 
 ## Status
 
- - implementing some improvements based on users' feedback
  - optimizing for usability, tuning defaults
- - trying to reduce the size of the code base
- - moving the code to dedicated module (to keep default bootstrap as lightweight as possible)
- - implementing generic "vault" based on X.509 certificates (primarily to support secure store for Maven repository credentials, and more)
- - documenting (about, getting started, reference)
  - working on unit tests
- - Due Date: Feb 28, 2015 (Got delayed, and I assume I've still got time since nobody really cares yet. If you do, drop me an email)
+ - code refactoring and standardization, cleaning up
+ - documenting (about, getting started, reference)
+ - Due Date: Mar 31, 2015 (Got delayed, and I assume I've still got time since nobody really cares yet. If you do, drop me an email)
 
 ## Documentation
 
@@ -27,7 +24,7 @@ This is standard fork of spring-boot repository. Original intention is to contri
 
 ## Download
 
- - https://github.com/patrikbeno/spring-boot/raw/MvnLauncherDist/springboot.jar
+ - http://greenhorn.sk/nexus/#nexus-search;gav~~spring-boot-launcher~~jar~
 
 ## FAQ
 
@@ -39,4 +36,4 @@ SpringBoot Launcher is designed to be a lightweight, plain old Java, JRE-only, n
 
 ---
 
--- mailto:patrikbeno@gmail.com[Patrik Beno], May 2014 - January 2015
+-- mailto:patrikbeno@gmail.com[Patrik Beno], May 2014 - March 2015
