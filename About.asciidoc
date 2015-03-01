@@ -24,7 +24,7 @@ This is standard fork of spring-boot repository. Original intention is to contri
 
 ## Download
 
- - http://greenhorn.sk/nexus/#nexus-search;gav~~spring-boot-launcher~~jar~
+ - http://goo.gl/wFMU7d
 
 ## FAQ
 
