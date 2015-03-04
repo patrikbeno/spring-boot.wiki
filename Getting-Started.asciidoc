@@ -3,13 +3,19 @@
 ## Getting the Launcher
 
 ``` bash
-$ wget https://github.com/patrikbeno/spring-boot/raw/MvnLauncherDist/springboot.jar
+$ curl -sL http://goo.gl/AxOaSe | bash
+```
+
+## Updating the Launcher
+
+``` bash
+$ ~/.springboot/update.sh
 ```
 
 ## First Run
 
 ``` bash
-$ java -jar springboot.jar
+$ java -jar ~/.springboot/springboot.jar
 ```
 
 ----
