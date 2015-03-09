@@ -6,7 +6,7 @@ This page provides overview for all of them. The goal is to provide single conso
 
 ## Fix NONE layout
 
-https://github.com/patrikbeno/spring-boot/tree/fix-none-layout
+https://github.com/patrikbeno/spring-boot/tree/fix-none-layout  
 (pull request pending)
 
 Existing NONE Spring Boot layout is an extension of JAR layout and as such it includes all the dependencies in lib/ folder. This is wrong. NONE layout should be empty. Nothing. Void. At most, some metadata might be provided.
@@ -15,7 +15,7 @@ Relation to Spring Boot Launcher? Launcher needs non-executable layout with no l
 
 ## Plugins: support for overriding layout-provided launcher class
 
-https://github.com/patrikbeno/spring-boot/commits/plugins
+https://github.com/patrikbeno/spring-boot/commits/plugins  
 (pull request pending)
 
 `Spring Boot` plugins "hijack" application's manifest by redirecting `Main-Class` attribute to a layout-provided launcher class and embedding some core `Spring Boot Loader` classes. Original `Main-Class` attribute is copied to `Start-Class` attribute which is handled by loader.
@@ -26,14 +26,14 @@ This, in particular, is the case of `Spring Boot Launcher`, which gave up on its
 
 ## Spring-Boot-Dependencies
 
-https://github.com/patrikbeno/spring-boot/tree/repackager-manifest-dependencies
+https://github.com/patrikbeno/spring-boot/tree/repackager-manifest-dependencies  
 (pull request not yet submitted)
 
 This modifies both Maven and Gradle plugins so that they populate Spring-Boot-Dependencies manifest attribute with list of Maven artifact dependencies. These few tens or hundreds characters can be considered a valuable dependency information stored within each artifact, or they can be utilized by dependency management tools like Spring Boot Launcher.
 
 ## Spring Boot Launcher
 
-https://github.com/patrikbeno/spring-boot/tree/launcher
+https://github.com/patrikbeno/spring-boot/tree/launcher  
 (pull request not yet submitted)
 
 Main code. It requires artifacts with properly populated `Spring-Boot-Dependencies` manifest attribute (provided by plugins), simple NONE layout with no embedded dependencies. Also, to build launcher itself, ability to customize launcher class is required.
