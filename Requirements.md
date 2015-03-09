@@ -2,7 +2,7 @@ Spring Boot Launcher is provided as a standalone module. This may or may not get
 
 These updates are broken into several small contributions submitted as pull requests.
 
-This page provides overview for all of them. The goal is to provide information that puts individual isolated pull request in a bigger context.
+This page provides overview for all of them. The goal is to provide single consolidated information that puts individual isolated pull requests in a wider context.
 
 ## Fix NONE layout
 
