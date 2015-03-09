@@ -4,7 +4,7 @@ These updates are broken into several small contributions submitted as pull requ
 
 This page provides overview for all of them. The goal is to provide information that puts individual isolated pull request in a bigger context.
 
-# Fix NONE layout
+## Fix NONE layout
 
 https://github.com/patrikbeno/spring-boot/tree/fix-none-layout
 
@@ -12,7 +12,7 @@ Existing NONE Spring Boot layout is an extension of JAR layout and as such it in
 
 Relation to Spring Boot Launcher? Launcher needs non-executable layout with no launcher class and no embedded libraries. Hence, instead of creating another redundant layout, how about fixing the existing NONE?
 
-# Plugins: support for overriding layout-provided launcher class
+## Plugins: support for overriding layout-provided launcher class
 
 https://github.com/patrikbeno/spring-boot/commits/plugins
 
@@ -22,7 +22,7 @@ The problem is, you might need to customize default launcher behavior, but the p
 
 This, in particular, is the case of Spring Boot Launcher, which gave up on its own dedicated layout but needs to customize default launcher.
 
-# Spring-Boot-Dependencies
+## Spring-Boot-Dependencies
 
 https://github.com/patrikbeno/spring-boot/tree/repackager-manifest-dependencies
 
