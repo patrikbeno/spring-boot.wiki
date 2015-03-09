@@ -26,4 +26,11 @@ This, in particular, is the case of Spring Boot Launcher, which gave up on its o
 
 https://github.com/patrikbeno/spring-boot/tree/repackager-manifest-dependencies
 
+This modifies both Maven and Gradle plugins so that they populate Spring-Boot-Dependencies manifest attribute with list of Maven artifact dependencies. These few tens or hundreds characters can be considered a valuable dependency information stored within each artifact, or they can be utilized by dependency management tools like Spring Boot Launcher.
+
+## Spring Boot Launcher
+
+https://github.com/patrikbeno/spring-boot/tree/launcher
+
+Main code. It requires artifacts with properly populated `Spring-Boot-Dependencies` manifest attribute (provided by plugins), simple NONE layout with no embedded dependencies. Also, to build launcher itself, ability to customize launcher class is required.
 
