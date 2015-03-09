@@ -16,11 +16,11 @@ Relation to Spring Boot Launcher? Launcher needs non-executable layout with no l
 
 https://github.com/patrikbeno/spring-boot/commits/plugins
 
-Spring Boot plugins update applications manifest and move Main-Class attribute into Start-Class, recognized by the Spring Boot Loader. Main-Class attribute is populated with launcher class name, declared by layout.
+`Spring Boot` plugins "hijack" application's manifest by redirecting `Main-Class` attribute to a layout-provided launcher class and embedding some core `Spring Boot Loader` classes. Original `Main-Class` attribute is copied to `Start-Class` attribute which is handled by loader.
 
 The problem is, you might need to customize default launcher behavior, but the plugins do not provide any means.
 
-This, in particular, is the case of Spring Boot Launcher, which gave up on its own dedicated layout but needs to customize default launcher.
+This, in particular, is the case of `Spring Boot Launcher`, which gave up on its own dedicated layout (see above) but needs to customize default launcher.
 
 ## Spring-Boot-Dependencies
 
