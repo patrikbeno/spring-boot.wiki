@@ -11,7 +11,7 @@ https://github.com/patrikbeno/spring-boot/tree/fix-none-layout
 
 Existing NONE Spring Boot layout is an extension of JAR layout and as such it includes all the dependencies in lib/ folder. This is wrong. NONE layout should be empty. Nothing. Void. At most, some metadata might be provided.
 
-Relation to Spring Boot Launcher? Launcher needs non-executable layout with no launcher class and no embedded libraries. Hence, instead of creating another redundant layout, how about fixing the existing NONE?
+Relation to Spring Boot Launcher? Launcher needs non-executable layout with no launcher class and no embedded libraries. Originally, I considered custom MAVEN layout but it is basically the same as NONE. Hence, instead of creating another redundant layout, how about fixing the existing one: NONE?
 
 ## Plugins: support for overriding layout-provided launcher class
 
