@@ -4,12 +4,9 @@ These updates are broken into several small contributions submitted as pull requ
 
 This page provides overview for all of them. The goal is to provide single consolidated information that puts individual isolated pull requests in a wider context.
 
-## Fix NONE layout
+## Repackager: Pluggable Layouts
 
-https://github.com/patrikbeno/spring-boot/tree/fix-none-layout  
-(pull request pending)
-
-Existing NONE Spring Boot layout is an extension of JAR layout and as such it includes all the dependencies in lib/ folder. This is wrong. NONE layout should be empty. Nothing. Void. At most, some metadata might be provided.
+https://github.com/spring-projects/spring-boot/pull/2629
 
 Relation to Spring Boot Launcher? Launcher needs non-executable layout with no launcher class and no embedded libraries. Originally, I considered custom MAVEN layout but it is basically the same as NONE. Hence, instead of creating another redundant layout, how about fixing the existing one: NONE?
 
