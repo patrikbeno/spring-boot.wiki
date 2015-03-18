@@ -1,4 +1,4 @@
-# Getting Started With SpringBoot MvnLauncher #
+# Getting Started With SpringBoot Launcher #
 
 ## Getting the Launcher
 
