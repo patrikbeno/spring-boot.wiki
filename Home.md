@@ -1,1 +1,1 @@
-Welcome to the spring-boot wiki!
+See [[About]]
