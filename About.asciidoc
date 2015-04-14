@@ -1,4 +1,4 @@
-# About SpringBoot MvnLauncher
+# About SpringBoot Launcher
 
 Tired of classpath, giant web app archives uploads, complex assemblies and complicated deployment and distribution models?
 Why not just run the application directly from online Maven repository, with only <150KB of independent, standalone
