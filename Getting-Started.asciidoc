@@ -3,7 +3,7 @@
 ## Getting the Launcher
 
 ``` bash
-$ curl -sL http://goo.gl/OQJHNQ | bash
+$ curl -sL http://goo.gl/hzPKnQ | bash
 ```
 
 ## Updating the Launcher
