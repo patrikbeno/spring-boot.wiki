@@ -15,7 +15,7 @@ $ ~/.springboot/update.sh
 ## First Run
 
 ``` bash
-$ java -jar springboot.jar
+$ java -jar ~/.springboot/springboot.jar
 ```
 
 or
@@ -24,7 +24,7 @@ or
 $ ~/.springboot/springboot.sh
 ```
 
-or, if the launcher is in your path:
+or, if the launcher is in your `~/bin` (handled optionally by installer):
 
 ``` bash
 $ springboot
