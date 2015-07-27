@@ -1,7 +1,7 @@
 # About SpringBoot Launcher
 
 Tired of classpath, giant web app archives uploads, complex assemblies and complicated deployment and distribution models?
-Why not just run the application directly from online Maven repository, with only <150KB of independent, standalone
+Why not just run the application directly from online Maven repository, with only <190KB of independent, standalone
 bootstrap code, without the full-blown Maven infrastructure on client?
 
 ## Disclaimer
