@@ -16,7 +16,7 @@ This is standard fork of spring-boot repository. Original intention is to contri
  - working on unit tests
  - code refactoring and standardization, cleaning up
  - documenting (about, getting started, reference)
- - Due Date: no specific release date. End of 2015 if I have to promise anything.
+ - Due Date: no specific release date. End of 2015 if I have to promise anything. Let me know if you're interested, I am willing speed things up on demand.
 
 ## Documentation
 
