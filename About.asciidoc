@@ -36,6 +36,14 @@ Capsule deals with a lot of different things that are out of scope of `SpringBoo
 
 SpringBoot Launcher is designed to be a lightweight, plain old Java, JRE-only, no dependencies, minimum-footprint application launcher. While JVM-related stuff is considered to be the responsibility of JVM launcher, dependencies resolution is owned by build process (Maven/Gradle/etc). `SpringBoot Launcher` requires the build system to resolve all dependencies and persist this information in artifact's manifest so that the launcher does not have to do any possibly error-prone heavy lifting (especially when it comes to version ranges, profiles, properties, placeholders, and stuff like that which usually occurs in POMs).
 
+## Testimonials
+
+image::yklogo.png
+
+YourKit supports open source projects with its full-featured Java Profiler.
+YourKit, LLC is the creator of https://www.yourkit.com/java/profiler/index.jsp[YourKit Java Profiler] and https://www.yourkit.com/.net/profiler/index.jsp[YourKit .NET Profiler], innovative and intelligent tools for profiling Java and .NET applications.
+
+
 ---
 
 -- mailto:patrikbeno@gmail.com[Patrik Beno], May 2014 - March 2015
