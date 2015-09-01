@@ -10,13 +10,8 @@ This is standard fork of spring-boot repository. Original intention is to contri
 
 ## Status
 
- - this documentation is obsolete, updating...
- - sychronizing with latest SpringBoot 1.3.0.M2
- - optimizing for usability, tuning defaults
- - working on unit tests
- - code refactoring and standardization, cleaning up
- - documenting (about, getting started, reference)
- - Due Date: no specific release date. End of 2015 if I have to promise anything. Let me know if you're interested, I am willing to speed things up on demand.
+- Migrating to https://github.com/jrevolt/io.jrevolt.launcher[io.jrevolt.launcher]
+- Detaching from SpringBoot code base
 
 ## Documentation
 
@@ -38,4 +33,4 @@ SpringBoot Launcher is designed to be a lightweight, plain old Java, JRE-only, n
 
 ---
 
--- mailto:patrikbeno@gmail.com[Patrik Beno], May 2014 - March 2015
+-- mailto:patrikbeno@gmail.com[Patrik Beno], May 2014 - August 2015
